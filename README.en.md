@@ -68,7 +68,7 @@ A standard DSH bundle (`package.json` → `dsh.bundle.patch` → `cordis.patch.y
 **From GitHub (recommended)** — pass it as the `install_bundle` spec, or install with pnpm:
 
 ```bash
-pnpm add git+https://github.com/Leader-txt/dsh-thinking-loop-guard.git#v0.2.4
+pnpm add git+https://github.com/Leader-txt/dsh-thinking-loop-guard.git#v0.2.5
 ```
 
 You can also download the source archive from [Releases](https://github.com/Leader-txt/dsh-thinking-loop-guard/releases) and install the extracted local directory from the plugin manager.

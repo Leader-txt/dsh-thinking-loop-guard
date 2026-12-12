@@ -70,7 +70,7 @@
 **从 GitHub 安装（推荐）**：在 DSH 的插件管理里把它作为 `install_bundle` 的 spec 传入，或用 pnpm 直接安装：
 
 ```bash
-pnpm add git+https://github.com/Leader-txt/dsh-thinking-loop-guard.git#v0.2.4
+pnpm add git+https://github.com/Leader-txt/dsh-thinking-loop-guard.git#v0.2.5
 ```
 
 也可以下载 [Releases](https://github.com/Leader-txt/dsh-thinking-loop-guard/releases) 里的源码包，然后在插件管理里安装解压后的本地目录。
