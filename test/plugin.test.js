@@ -145,7 +145,7 @@ test('a custom notice text is delivered to the model', async () => {
   assert.deepEqual(injected[0].content, [{ type: 'text', text: '思考在打转，跳过它继续执行。' }])
 })
 
-test('the notice budget stops further cuts', async () => {
+test('a spent notice budget still stops the call, without a new notice', async () => {
   const { agent, injected } = fakeAgent()
   const ctx = fakeContext({ agents: fakeRegistry(agent) })
   apply(ctx, { maxNudges: 1 })
@@ -156,8 +156,9 @@ test('the notice budget stops further cuts', async () => {
 
   const secondChunks = [...deltaChunks(LOOP, 'reasoning-delta'), STOP]
   const second = await runStream(ctx, secondChunks)
-  assert.deepEqual(second, secondChunks)
-  assert.equal(injected.length, 1)
+  assert.equal(last(second).type, 'finish')
+  assert.equal(second.length < secondChunks.length, true, 'the call is still cut')
+  assert.equal(injected.length, 1, 'no notice is queued once the budget is spent')
 })
 
 test('a user message resets the notice budget', async () => {

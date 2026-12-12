@@ -1,6 +1,6 @@
 {
   "name": "dsh-thinking-loop-guard",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "Stops a DeepSeek Harness model call when its reasoning starts repeating itself.",
   "type": "module",
   "main": "lib/index.js",
