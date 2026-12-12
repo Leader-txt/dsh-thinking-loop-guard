@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Thinking Loop Guard",
+    "description": "Cuts the looped thinking, tells the model, and lets it keep working instead of failing the turn."
+  }
+}

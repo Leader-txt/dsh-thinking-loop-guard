@@ -1,0 +1,5 @@
+# Bundle patch applied when `dsh-thinking-loop-guard` is inserted into a profile.
+# The row `name` resolves the plugin package installed from this bundle.
+- insert:
+    - id: dsh-thinking-loop-guard
+      name: dsh-thinking-loop-guard
