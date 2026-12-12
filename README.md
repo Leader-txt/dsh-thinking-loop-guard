@@ -65,7 +65,17 @@
 
 ## 安装
 
-本包是标准的 DSH bundle（`package.json` 的 `dsh.bundle.patch` 指向 `cordis.patch.yml`）。在 profile 设置页的插件管理里安装本地目录即可：
+本包是标准的 DSH bundle（`package.json` 的 `dsh.bundle.patch` 指向 `cordis.patch.yml`）。三种安装方式：
+
+**从 GitHub 安装（推荐）**：在 DSH 的插件管理里把它作为 `install_bundle` 的 spec 传入，或用 pnpm 直接安装：
+
+```bash
+pnpm add git+https://github.com/Leader-txt/dsh-thinking-loop-guard.git#v0.2.4
+```
+
+也可以下载 [Releases](https://github.com/Leader-txt/dsh-thinking-loop-guard/releases) 里的源码包，然后在插件管理里安装解压后的本地目录。
+
+**本地目录安装**：在 profile 设置页的插件管理里安装本地目录即可：
 
 ```bash
 # 开发时直接测试

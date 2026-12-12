@@ -63,6 +63,16 @@ Rows in the profile's `cordis.yml` accept (all optional):
 
 ## Install
 
-A standard DSH bundle (`package.json` → `dsh.bundle.patch` → `cordis.patch.yml`). Install the local directory from the profile's plugin manager, or run the bundled tests with `npm test`. It is a host-side plugin: the first install needs one DSH restart so the bundle joins the composition; later config edits hot-reload on save and apply to the next message.
+A standard DSH bundle (`package.json` → `dsh.bundle.patch` → `cordis.patch.yml`).
+
+**From GitHub (recommended)** — pass it as the `install_bundle` spec, or install with pnpm:
+
+```bash
+pnpm add git+https://github.com/Leader-txt/dsh-thinking-loop-guard.git#v0.2.4
+```
+
+You can also download the source archive from [Releases](https://github.com/Leader-txt/dsh-thinking-loop-guard/releases) and install the extracted local directory from the plugin manager.
+
+**From a local directory** — install the local directory from the profile's plugin manager, or run the bundled tests with `npm test`. It is a host-side plugin: the first install needs one DSH restart so the bundle joins the composition; later config edits hot-reload on save and apply to the next message.
 
 Icon: `icon.svg` (36×36, `currentColor` strokes, follows the theme). Locale metadata: `locale/en.json`, `locale/zh.json`.
